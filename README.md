@@ -1,5 +1,7 @@
 # Trekker 🏔️
 
+[![Cyberwave Physical AI](https://raw.githubusercontent.com/cyberwave-os/.github/main/assets/brand/cyberwave-physical-ai-badge.svg)](https://cyberwave.com)
+
 Autonomous construction site inspection rover built on [Cyberwave](https://cyberwave.com).
 
 Trekker patrols a pre-mapped environment, detects hazards using a YOLOv8 + VLM pipeline, and streams position-tagged anomaly logs to a live supervisory dashboard — all running on a UGV Beast rover.
